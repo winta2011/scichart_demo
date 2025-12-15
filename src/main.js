@@ -1,0 +1,8 @@
+import { createApp } from 'vue'
+import './style.css'
+import App from './App.vue'
+// import { SciChartSurface } from "scichart";
+
+// SciChartSurface.setRuntimeLicenseKey("2qHiYlDDVkdg/CGEetAaLwxk7gJXg9U4ntBfNji+N8lQMV2Gyt5aifYm/EetU71/E1ah/loltaNnunQJ6GDJvaOCr2fInq9DtsJFZgKpL0V8bXS5Bud98xAS0gOqbgKAuyaYe3LBE2BIdydBgcY9u7hD5KjLmbOfH39AIdWYOlkYIymVz2qCY2V+mXY0NX4ApdxjLfqgGWPSx/EYduAdRH95V4JUPPr9e6D8jfF2kQOYsGEWwdRwnu2WE2MxoZzuuIi2re1bKwabaKZl5O5Ei0keV5NwPA8FChl11gG27VZ2IlVYwvhEYBVrO/5tbdpxMXmBq+qnezE8SEUjNuz2swA535TbDnUvHwi74Vx1USzDYyChzYdtkY+E3bjB+jOrvTS7vVymNDF8RdtdT3pMVwbgqYyoVjjLPNaNDCCxrkEPB/Vik1Azmt+45maeCPbyZ0uqY25Wa4ijqy5MMeXXMpx0d5KH4k+pd0XbsYSdZ2j9uqKnemedAsempUUzWqQq+oK4uaWPQFGxMxOdZt0yz1r/ZLSZ4ri0lYx32PXZVUER6T8WR6a5GlJDA5tnUlKSsPLeIonfbogiXDP4N0LvNGSC6hI+uWoKi5Wt1y64ox4zCNeoQs4KbHF81+WyMH+jYHf2zT+9h2TG");
+
+createApp(App).mount('#app')
